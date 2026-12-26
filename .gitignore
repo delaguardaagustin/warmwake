@@ -1,0 +1,4 @@
+# Se publica sin dominio hasta que el DNS de warmwake.com apunte a GitHub (ver CLAUDE/Proyectos/Warmwake/MOVER-DOMINIO-A-AGENCIA.md).
+# Ese dia: borrar esta linea, git add CNAME y push.
+CNAME
+__pycache__/

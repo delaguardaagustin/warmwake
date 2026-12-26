@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Generado por construir.py: no editar a mano, se sobrescribe. -->
+<title>Warmwake · Websites for businesses, built before you pay</title>
+<meta name="description" content="I build your business website before you pay: you see it live and, if you don’t like it, you don’t pay. Warmwake is the international studio of SENTRY-CODE.">
+<link rel="canonical" href="https://warmwake.com/">
+<link rel="alternate" hreflang="en" href="https://warmwake.com/">
+<link rel="alternate" hreflang="es" href="https://warmwake.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://warmwake.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Warmwake">
+<meta property="og:url" content="https://warmwake.com/">
+<meta property="og:title" content="Warmwake · Websites for businesses, built before you pay">
+<meta property="og:description" content="I build your business website before you pay: you see it live and, if you don’t like it, you don’t pay. Warmwake is the international studio of SENTRY-CODE.">
+<meta property="og:image" content="https://warmwake.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://warmwake.com/assets/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Warmwake", "url": "https://warmwake.com/", "image": "https://warmwake.com/assets/og-image.jpg", "telephone": "+56974479565", "email": "contacto@sentry-code.cl", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressCountry": "CL"}, "parentOrganization": {"@type": "Organization", "name": "SENTRY-CODE", "url": "https://sentry-code.cl/"}, "founder": {"@type": "Person", "name": "Agustín de la Guarda"}}</script>
+<meta name="theme-color" content="#f7f1e6">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/fraunces.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:300 800;font-display:swap;src:url(assets/fonts/fraunces-italic.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/dm-sans.woff2) format("woff2")}
+
+:root{
+  --fondo:#f7f1e6;--plano:#efe6d6;--papel:#fffaf1;
+  --texto:#221a12;--suave:#65574a;
+  --miel:#e3a23c;--miel-claro:#efb95f;--tinta-miel:#23170a;
+  --ambar:#8f540d;--alba:#a8522f;
+  --noche:#1b130d;--crema:#f4ead9;--crema-suave:#c9b9a6;
+  --linea:rgba(34,26,18,.14);--linea-2:rgba(34,26,18,.3);
+  --serif:"Fraunces","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ancho:1200px;--margen:clamp(20px,4.4vw,44px);
+  --retrato:52px;
+  --salida:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--texto);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-tap-highlight-color:rgba(227,162,60,.3);overflow-x:clip}
+::selection{background:var(--miel);color:var(--tinta-miel)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+:focus-visible{outline:2px solid var(--ambar);outline-offset:3px}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ancho{width:min(var(--ancho),100% - 2*var(--margen));margin-inline:auto}
+.saltar{position:fixed;left:12px;top:-70px;z-index:50;background:var(--miel);color:var(--tinta-miel);padding:12px 16px;border-radius:10px;font-weight:700;transition:top .2s}
+.saltar:focus{top:12px}
+
+/* ---------- botones y enlaces ---------- */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid var(--linea-2);background:transparent;color:var(--texto);font:700 1rem/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s,transform .25s var(--salida)}
+.boton svg{width:20px;height:20px;flex:none;fill:currentColor}
+.boton svg.trazo,.enlace svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.boton:hover{border-color:var(--ambar);color:var(--ambar)}
+.boton:active{transform:translateY(1px)}
+.boton.miel{background:var(--miel);border-color:var(--miel);color:var(--tinta-miel)}
+.boton.miel:hover{background:var(--miel-claro);border-color:var(--miel-claro);color:var(--tinta-miel);transform:translateY(-2px)}
+.boton.chico{min-height:44px;padding:0 18px;font-size:.94rem}
+.enlace{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--ambar);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em;text-decoration-color:rgba(143,84,13,.45);transition:color .2s,text-decoration-color .2s}
+.enlace:hover{color:var(--texto);text-decoration-color:currentColor}
+.enlace svg{width:16px;height:16px;flex:none;transition:transform .25s var(--salida)}
+.enlace:hover svg{transform:translate(2px,-2px)}
+
+/* ---------- cabecera ---------- */
+.cabecera{position:fixed;inset:0 0 auto 0;z-index:30;background:rgba(247,241,230,.95);border-bottom:1px solid var(--linea);transition:background-color .3s,border-color .3s}
+.js .cabecera:not(.fija){background:transparent;border-bottom-color:transparent}
+.cabecera .ancho{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marca{display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;white-space:nowrap;font:600 1.32rem/1 var(--serif);letter-spacing:-.01em;color:var(--texto)}
+.marca svg{width:34px;height:34px;flex:none;margin-top:-4px}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px)}
+.menu a:not(.boton){font-size:.95rem;font-weight:500;color:var(--suave);text-decoration:none;padding:12px 2px;transition:color .2s}
+.menu a:not(.boton):hover{color:var(--texto)}
+.menu .idioma{display:flex;align-items:center;font:700 .82rem/1 var(--sans);letter-spacing:.08em;color:var(--linea-2)}
+.menu .idioma a{display:inline-flex;align-items:center;min-height:44px;padding:0 7px;color:var(--suave);text-decoration:none}
+.menu .idioma a[aria-current]{color:var(--texto);text-decoration:underline;text-decoration-color:var(--miel);text-decoration-thickness:2px;text-underline-offset:.45em}
+
+/* ---------- portada ---------- */
+.portada{position:relative;overflow:hidden;display:flex;align-items:center;padding:96px 0 48px}
+.portada::before{content:"";position:absolute;z-index:-1;right:-14%;bottom:-62%;width:min(1100px,95vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(227,162,60,.26),rgba(227,162,60,.08) 62%,rgba(227,162,60,0))}
+.portada-rejilla{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:center}
+.saludo{display:flex;align-items:center;gap:14px;font-size:1rem;color:var(--suave)}
+.saludo strong{color:var(--texto);font-weight:700}
+.retrato{flex:none;width:var(--retrato);height:var(--retrato);border-radius:50%;object-fit:cover;outline:2px solid var(--miel);outline-offset:3px}
+.portada h1{margin-top:18px;font-size:clamp(2.4rem,3.9vw,3.7rem);line-height:1.03;letter-spacing:-.02em;font-weight:500}
+.portada h1 em{display:block;font-style:italic;font-weight:400;color:var(--ambar)}
+.oferta{font-size:clamp(1.08rem,1.35vw,1.22rem);line-height:1.5;color:#3d3126;max-width:33em;margin-top:18px}
+
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px clamp(20px,2.4vw,30px);margin-top:24px;padding:18px clamp(18px,2vw,24px);border:1px solid var(--linea-2);border-radius:16px;background:var(--papel);max-width:34rem}
+.ficha-precio{display:flex;flex-direction:column;padding-right:clamp(20px,2.4vw,30px);border-right:1px solid var(--linea)}
+.ficha-precio strong{font:500 clamp(2.5rem,3.6vw,3.1rem)/1 var(--serif);letter-spacing:-.02em;color:var(--texto)}
+.ficha-precio.sin-monto strong{max-width:6.5em;font-size:clamp(1.55rem,2.1vw,1.85rem);line-height:1.05}
+.ficha-precio span{margin-top:6px;font-size:.86rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ambar)}
+.ficha-lista{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:.98rem;line-height:1.4}
+.ficha-lista li{position:relative;padding-left:24px}
+.ficha-lista li::before{content:"";position:absolute;left:3px;top:.42em;width:10px;height:5px;border-left:2px solid var(--ambar);border-bottom:2px solid var(--ambar);transform:rotate(-45deg)}
+.ficha-lista .opcional{color:var(--suave)}
+.ficha-lista .opcional::before{border-color:var(--alba)}
+.ficha-cotizar{grid-column:1/-1;justify-self:start;min-height:40px;margin-top:4px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.tambien{margin-top:14px;font-size:.96rem;color:var(--suave)}
+.tambien a{color:var(--texto);text-underline-offset:.25em;text-decoration-color:var(--linea-2);transition:color .2s,text-decoration-color .2s}
+.tambien a:hover{color:var(--ambar);text-decoration-color:currentColor}
+.relacion{margin-top:6px;font-size:.9rem;color:var(--suave)}
+
+.vitrina{position:relative;display:block;width:100%;max-width:620px;justify-self:end;padding:0 0 9% 0;text-decoration:none}
+.navegador{display:block;border-radius:12px;border:1px solid var(--linea-2);background:var(--papel);overflow:hidden;box-shadow:0 34px 50px -32px rgba(60,38,12,.55);transition:transform .45s var(--salida)}
+.navegador-barra{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--linea)}
+.navegador-barra i{width:9px;height:9px;border-radius:50%;background:#d9ccb8}
+.navegador-barra span{display:flex;align-items:center;gap:8px;margin-left:10px;flex:1;min-width:0;padding:5px 12px;border-radius:999px;background:var(--plano);font-size:.8rem;font-weight:600;color:var(--suave);white-space:nowrap;overflow:hidden}
+.navegador-barra span::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--miel)}
+.navegador img{width:100%;aspect-ratio:1152/720;object-fit:cover}
+.vitrina .cel{position:absolute;right:-2%;bottom:0;width:25%;aspect-ratio:360/780;object-fit:cover;border-radius:18px;border:5px solid #221a12;outline:1px solid var(--linea-2);background:#000;box-shadow:0 28px 48px -20px rgba(60,38,12,.6);transition:transform .45s var(--salida)}
+.vitrina:hover .navegador{transform:translateY(-2px)}
+.vitrina:hover .cel{transform:translateY(-8px)}
+
+/* ---------- franja de clientes ---------- */
+.prueba{border-block:1px solid var(--linea);padding:22px 0;background:var(--papel)}
+.prueba .ancho{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px clamp(20px,3vw,40px)}
+.prueba-cabeza{flex:none}
+.prueba-titulo{font-family:var(--sans);font-size:.92rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ambar)}
+.prueba-nota{margin-top:2px;font-size:.88rem;color:var(--suave)}
+.prueba-lista{flex:1 1 30rem;display:flex;flex-wrap:wrap;gap:6px 0;margin:0;padding:0;list-style:none;font:italic 400 clamp(1.08rem,1.45vw,1.25rem)/1.3 var(--serif);color:var(--texto)}
+.prueba-lista li{white-space:nowrap}
+.prueba-lista li:not(:last-child)::after{content:"·";margin:0 .55em;color:var(--alba);font-style:normal}
+
+/* ---------- secciones ---------- */
+.seccion{padding:clamp(72px,10vw,132px) 0}
+.titulo{max-width:44rem}
+.titulo h2,.faq h2{font-size:clamp(2.25rem,5.2vw,3.6rem);line-height:1.03;letter-spacing:-.02em}
+.titulo p{margin-top:16px;color:var(--suave);font-size:1.1rem;max-width:36em}
+.junto{white-space:nowrap}
+.nuevo{font:700 .8rem/1 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--alba);margin-left:10px;vertical-align:.32em;white-space:nowrap}
+
+/* ---------- trabajos ---------- */
+.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(48px,5vw,72px) clamp(24px,3vw,44px);margin-top:clamp(40px,6vw,72px)}
+.obra-vista{position:relative;display:block;margin-bottom:30px}
+.obra.destacada{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:0 clamp(28px,4vw,64px);align-items:center;padding-bottom:clamp(36px,4vw,56px);border-bottom:1px solid var(--linea)}
+.obra.destacada .obra-vista{margin-bottom:22px}
+.obra.destacada h3{font-size:clamp(2rem,3.4vw,2.8rem)}
+.obra-vista .pc{width:100%;border-radius:10px;border:1px solid var(--linea);background:var(--plano);box-shadow:0 24px 40px -30px rgba(60,38,12,.5)}
+.obra-vista .cel{position:absolute;right:5%;bottom:-22px;width:21%;border-radius:14px;border:4px solid #221a12;outline:1px solid var(--linea-2);background:#000;box-shadow:0 22px 40px -18px rgba(60,38,12,.6)}
+.obra-vista .pc,.obra-vista .cel{transition:transform .9s var(--salida)}
+.js .obra:not(.vista) .pc{transform:scale(.975)}
+.js .obra:not(.vista) .cel{transform:translateY(30px)}
+.obra-vista:hover .cel{transform:translateY(-8px)}
+.obra h3{font-size:clamp(1.5rem,2vw,1.8rem);line-height:1.1;font-weight:600;letter-spacing:-.01em}
+.rubro{margin-top:6px;font:italic 400 1.08rem/1.3 var(--serif);color:var(--suave)}
+.obra .que{margin-top:12px;color:var(--suave);max-width:34em}
+.datos{display:flex;flex-wrap:wrap;gap:2px 16px;margin:12px 0 0;padding:0;list-style:none;font-size:.94rem;font-weight:600}
+.datos li{display:flex;align-items:center;gap:8px}
+.datos li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--miel)}
+.obra .enlace{margin-top:8px}
+.mas-obras{margin-top:clamp(40px,6vw,72px);padding-top:22px;border-top:1px solid var(--linea)}
+
+/* ---------- quién soy ---------- */
+.quien{background:var(--plano);border-block:1px solid var(--linea)}
+.quien-rejilla{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.quien h2{font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.05;letter-spacing:-.02em}
+.carta p{font:400 clamp(1.22rem,2vw,1.5rem)/1.45 var(--serif)}
+.carta p+p{margin-top:.9em}
+.carta .aparte{font:400 1.02rem/1.55 var(--sans);color:var(--suave);padding-top:.9em;border-top:1px solid var(--linea)}
+.carta .firma{display:flex;align-items:center;gap:14px;margin-top:1.3em;font:italic 400 2.2rem/1 var(--serif);color:var(--ambar)}
+.firma img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+
+/* ---------- servicios ---------- */
+.servicios{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;border-bottom:1px solid var(--linea)}
+.servicio{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,300px);gap:8px clamp(20px,3vw,44px);align-items:start;padding:30px 0;border-top:1px solid var(--linea)}
+.servicio h3{font-size:clamp(1.55rem,2.4vw,1.95rem);line-height:1.1;font-weight:600;letter-spacing:-.01em}
+.lema{margin-top:4px;font:italic 400 1.12rem/1.3 var(--serif);color:var(--suave)}
+.servicio .que{margin-top:10px;color:var(--suave);max-width:38em}
+.valor{font:500 clamp(1.6rem,2.4vw,2rem)/1.05 var(--serif)}
+.nota{margin-top:6px;font-size:.94rem;color:var(--suave)}
+.enlaces{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px}
+
+.dibujo{width:68px;height:68px;overflow:visible;color:#8b7b6a;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dibujo [pathLength]{stroke-dasharray:1 1.5;stroke-dashoffset:0}
+.dibujo .oro{stroke:var(--miel)}
+.dibujo .cel{stroke:var(--alba)}
+.dibujo .r-oro{fill:var(--miel);stroke:none}
+.dibujo .r-cel{fill:var(--alba);stroke:none}
+.dibujo .tapa{fill:var(--fondo)}
+.dibujo .caja{transform-box:fill-box;transform-origin:center}
+.servicio.fuera .dibujo *{animation-play-state:paused}
+@keyframes d-traza{0%{stroke-dashoffset:1.25}16%,84%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:1.25}}
+@keyframes d-brota{0%{transform:scale(0)}12%{transform:scale(1.14)}18%,82%{transform:scale(1)}94%,100%{transform:scale(0)}}
+.d-web .b1{animation:d-traza 6s infinite both}
+.d-web .b2{animation:d-traza 6s .35s infinite both}
+.d-web .b3{animation:d-traza 6s .7s infinite both}
+.d-web .b4{animation:d-brota 6s 1.05s infinite both}
+.d-auto .pulso{stroke-dasharray:.18 1.5;stroke-dashoffset:-.41;animation:d-corre 3.4s linear infinite}
+.d-auto .n2{animation:d-late 3.4s infinite}
+@keyframes d-corre{0%{stroke-dashoffset:.3}100%{stroke-dashoffset:-1.05}}
+@keyframes d-late{0%,76%,100%{transform:scale(1)}86%{transform:scale(1.45)}}
+.d-sistema .c{transform-box:fill-box;transform-origin:50% 100%;animation:d-sube 3.6s ease-in-out infinite alternate}
+.d-sistema .c2{animation-duration:4.4s;animation-delay:-1.2s}
+.d-sistema .c3{animation-duration:3.1s;animation-delay:-2.1s}
+.d-sistema .c4{animation-duration:5s;animation-delay:-.6s}
+@keyframes d-sube{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.d-pc .carga{opacity:0;animation:d-carga 6s infinite}
+.d-pc .ok{animation:d-ok 6s infinite}
+@keyframes d-carga{0%{opacity:1;stroke-dashoffset:1.25}44%{opacity:1;stroke-dashoffset:0}52%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes d-ok{0%,54%{stroke-dashoffset:1.25}68%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:1.25}}
+.d-legal .rayo{opacity:0;animation:d-rayo 6.5s infinite}
+.d-legal .sello{animation:d-sello 6.5s infinite}
+.d-legal .ok{animation:d-ok2 6.5s infinite}
+@keyframes d-rayo{0%{opacity:0;transform:translateY(0)}6%,44%{opacity:1}50%,100%{opacity:0;transform:translateY(30px)}}
+@keyframes d-sello{0%,50%{transform:scale(0)}60%{transform:scale(1.1)}66%,92%{transform:scale(1)}100%{transform:scale(0)}}
+@keyframes d-ok2{0%,62%{stroke-dashoffset:1.25}76%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:1.25}}
+.d-bot .p{transform-box:fill-box;animation:d-salta 4.8s infinite}
+.d-bot .p2{animation-delay:.16s}
+.d-bot .p3{animation-delay:.32s}
+.d-bot .resp{transform-box:fill-box;transform-origin:100% 100%;animation:d-resp 4.8s infinite}
+@keyframes d-salta{0%,12%,24%,36%,48%,100%{transform:none}6%,18%,30%,42%{transform:translateY(-3.5px)}}
+@keyframes d-resp{0%,54%{transform:scale(0)}62%{transform:scale(1.08)}68%,92%{transform:scale(1)}100%{transform:scale(0)}}
+.d-google .pin{animation:d-cae 4.4s infinite}
+.d-google .onda{opacity:.55;animation:d-onda 4.4s infinite}
+@keyframes d-cae{0%{transform:translateY(-14px);opacity:0}10%{opacity:1}24%{transform:translateY(0)}30%{transform:translateY(-3px)}36%,90%{transform:none;opacity:1}100%{transform:translateY(-14px);opacity:0}}
+@keyframes d-onda{0%,22%{transform:scale(.2);opacity:0}26%{opacity:.9}62%,100%{transform:scale(1.2);opacity:0}}
+.d-tareas .t1{animation:d-tic 6.4s infinite both}
+.d-tareas .t2{animation:d-tic 6.4s .9s infinite both}
+.d-tareas .t3{animation:d-tic 6.4s 1.8s infinite both}
+@keyframes d-tic{0%,6%{stroke-dashoffset:1.25}16%,80%{stroke-dashoffset:0}90%,100%{stroke-dashoffset:1.25}}
+
+/* ---------- cómo trabajo ---------- */
+.pasos{--avance:1;position:relative;list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,3vw,40px)}
+.pasos::before,.pasos::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--linea)}
+.pasos::after{top:-.5px;height:2px;background:var(--miel);transform-origin:0 50%;transform:scaleX(var(--avance))}
+.pasos li{position:relative;padding-top:26px}
+.pasos li::before{content:"";position:absolute;z-index:1;left:0;top:-5px;width:11px;height:11px;border-radius:50%;background:var(--fondo);border:2px solid var(--miel)}
+.pasos .num{display:block;font:italic 400 3.4rem/1 var(--serif);color:var(--ambar)}
+.pasos h3{margin-top:10px;font-size:1.5rem;line-height:1.12;font-weight:600;letter-spacing:-.01em}
+.pasos p{margin-top:10px;color:var(--suave);font-size:1rem}
+.garantia{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:clamp(36px,5vw,60px);padding-top:28px;border-top:1px solid var(--linea)}
+.garantia p{font:500 clamp(1.7rem,3.6vw,2.6rem)/1.05 var(--serif);letter-spacing:-.015em}
+.garantia em{font-style:italic;font-weight:400;color:var(--ambar)}
+
+/* ---------- precios ---------- */
+.precios{background:var(--plano);border-block:1px solid var(--linea)}
+.planes{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:start;margin-top:clamp(36px,5vw,60px)}
+.plan.principal{background:var(--papel);border:1px solid var(--linea-2);border-radius:20px;padding:clamp(24px,3.4vw,44px)}
+.plan h3{font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.1;font-weight:600;letter-spacing:-.01em}
+.plan .para{margin-top:6px;color:var(--suave)}
+.monto{margin-top:18px;font:500 clamp(3.4rem,7vw,5.2rem)/1 var(--serif);letter-spacing:-.02em}
+.monto span{display:block;margin-top:8px;font:600 1rem/1.4 var(--sans);letter-spacing:0;color:var(--suave)}
+.monto.chico{font-size:clamp(2rem,3.4vw,2.6rem)}
+.incluye{list-style:none;margin:22px 0 24px;padding:0;display:grid;gap:10px}
+.incluye li{position:relative;padding-left:28px}
+.incluye li::before{content:"";position:absolute;left:4px;top:.5em;width:11px;height:6px;border-left:2px solid var(--ambar);border-bottom:2px solid var(--ambar);transform:rotate(-45deg)}
+.planes-lado .plan{padding-bottom:26px}
+.planes-lado .plan+.plan{border-top:1px solid var(--linea);padding-top:30px}
+.planes-lado .incluye{margin-bottom:12px}
+.letra{margin-top:36px;color:var(--suave)}
+.letra a{color:var(--ambar);font-weight:700;text-underline-offset:.25em}
+
+/* ---------- preguntas ---------- */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,96px);align-items:start}
+.faq h2{position:sticky;top:104px}
+.faq-lista{border-bottom:1px solid var(--linea)}
+.faq details{border-top:1px solid var(--linea)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;font:500 clamp(1.25rem,2vw,1.55rem)/1.2 var(--serif);transition:color .2s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--ambar),var(--ambar)) center/100% 2px no-repeat,linear-gradient(var(--ambar),var(--ambar)) center/2px 100% no-repeat;transition:transform .3s var(--salida)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{color:var(--ambar)}
+.faq details p{padding:0 0 24px;color:var(--suave);max-width:40em}
+
+/* ---------- cierre: amanece ---------- */
+.cierre{position:relative;overflow:hidden;padding:clamp(64px,9vw,110px) 0 0;text-align:center;background:var(--noche);color:var(--crema)}
+.cierre-centro{display:flex;flex-direction:column;align-items:center}
+.amanecer{width:min(300px,70vw);height:auto;overflow:visible}
+.amanecer .disco,.amanecer .rayos,.amanecer .estela{transition:transform 1.8s var(--salida),opacity 1.4s ease}
+.js .cierre:not(.amanece) .disco{transform:translateY(66px)}
+.js .cierre:not(.amanece) .rayos{opacity:0;transform:translateY(20px)}
+.js .cierre:not(.amanece) .estela{opacity:0}
+.amanecer .rayos{transition-delay:.5s}
+.amanecer .e2{transition-delay:.7s}
+.amanecer .e3{transition-delay:.9s}
+.cierre h2{margin-top:18px;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1;letter-spacing:-.02em}
+.cierre-centro>p{margin-top:16px;color:var(--crema-suave);font-size:1.1rem;max-width:34em}
+.cierre .acciones{justify-content:center;margin-top:28px}
+.cierre-centro>.contacto{display:flex;flex-wrap:wrap;justify-content:center;gap:0 26px;margin-top:14px;font-size:1rem}
+.contacto a{display:inline-flex;align-items:center;min-height:44px;color:var(--crema);text-underline-offset:.25em;text-decoration-color:rgba(244,234,217,.35)}
+.contacto a:hover{color:var(--miel-claro)}
+.cierre :focus-visible{outline-color:var(--miel)}
+.gigante{margin:clamp(40px,7vw,90px) 0 0;padding-bottom:.1em;font:500 clamp(2.8rem,15.4vw,17rem)/.84 var(--serif);letter-spacing:-.03em;white-space:nowrap;color:var(--miel)}
+
+/* ---------- pie ---------- */
+.pie{background:var(--noche);border-top:1px solid rgba(244,234,217,.14);padding:20px 0 30px;font-size:.94rem;color:var(--crema-suave)}
+.pie .ancho{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px}
+.pie nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.pie a{display:inline-flex;align-items:center;min-height:44px;color:var(--crema-suave);text-underline-offset:.25em;text-decoration-color:rgba(244,234,217,.3)}
+.pie a:hover{color:var(--crema)}
+.pie :focus-visible{outline-color:var(--miel)}
+
+.barra-wa{display:none}
+
+/* ---------- computador ---------- */
+@media (min-width:900px){
+  .portada{min-height:calc(100vh - 70px);min-height:calc(100svh - 70px)}
+}
+@media (min-width:900px) and (max-width:1099px){
+  .obras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .menu{gap:14px}
+}
+
+/* ---------- celular y tableta ---------- */
+@media (max-width:899px){
+  :root{--retrato:46px}
+  .menu>a:not(.boton){display:none}
+  .menu{gap:6px}
+  .menu .idioma{margin-right:4px}
+  .portada{padding:84px 0 36px}
+  .portada::before{right:-60%;bottom:-30%;width:150vw}
+  .portada-rejilla{grid-template-columns:minmax(0,1fr);gap:40px}
+  .portada h1{margin-top:18px;font-size:clamp(2.3rem,10.2vw,3.6rem);line-height:1.03}
+  .oferta{margin-top:14px}
+  .ficha{grid-template-columns:minmax(0,1fr);margin-top:20px;padding:16px 18px}
+  .ficha-precio{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:0 0 12px;margin-bottom:6px;border-right:0;border-bottom:1px solid var(--linea)}
+  .ficha-precio.sin-monto strong{max-width:none}
+  .ficha-precio span{margin-top:0}
+  .ficha-lista{font-size:.94rem}
+  .vitrina{justify-self:stretch;max-width:560px;padding-bottom:12%}
+  .vitrina .cel{right:0;width:27%}
+  .acciones .boton{flex:1 1 auto;padding:0 16px;gap:8px;font-size:.97rem}
+  .cierre .acciones .boton{flex:0 1 auto}
+  .prueba .ancho{display:block}
+  .prueba-lista{margin-top:10px}
+  .obras{grid-template-columns:minmax(0,1fr)}
+  .obra.destacada{display:block}
+  .barra-wa{display:flex;position:fixed;z-index:40;left:0;right:0;bottom:0;padding:10px var(--margen) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(247,241,230,.97);border-top:1px solid var(--linea);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--salida),visibility 0s .35s}
+  .barra-wa.visible{transform:none;visibility:visible;transition:transform .35s var(--salida),visibility 0s}
+  .barra-wa .boton{flex:1}
+  .pie{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  .quien-rejilla,.planes,.faq{grid-template-columns:1fr}
+  .faq h2{position:static}
+  .servicio{grid-template-columns:54px minmax(0,1fr);gap:0 14px;padding:26px 0}
+  .servicio>div:not(.servicio-precio){display:contents}
+  .dibujo{width:54px;height:54px;grid-row:1/3;align-self:center}
+  .servicio h3,.servicio .lema{grid-column:2}
+  .servicio h3{align-self:end}
+  .servicio h3 .nuevo{display:block;margin:7px 0 0}
+  .servicio .lema{align-self:start}
+  .servicio .que,.servicio-precio{grid-column:1/-1}
+  .servicio .que{margin-top:14px}
+  .servicio-precio{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:baseline;margin-top:14px}
+  .servicio-precio .nota{margin-top:0}
+  .servicio-precio .enlaces{grid-column:1/-1}
+  .pasos{grid-template-columns:1fr;gap:0;padding-left:32px}
+  .pasos::before,.pasos::after{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto}
+  .pasos::after{left:4.5px;top:0;width:2px;height:auto;transform-origin:50% 0;transform:scaleY(var(--avance))}
+  .pasos li{padding:0 0 34px}
+  .pasos li:last-child{padding-bottom:6px}
+  .pasos li::before{left:-32px;top:16px}
+  .garantia .boton{flex:1 1 auto}
+}
+@media (max-width:520px){
+  .menu .boton.chico{width:44px;padding:0;gap:0}
+  .menu .boton.chico svg{width:22px;height:22px}
+  .wa-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media (max-width:340px){
+  .marca{font-size:1.15rem}
+  .marca svg{width:30px;height:30px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .dibujo *{animation:none!important}
+  .boton,.enlace svg,.obra-vista .pc,.obra-vista .cel,.faq summary::after,.navegador,.vitrina .cel,.barra-wa,.amanecer *{transition:none!important}
+  .js .obra:not(.vista) .pc,.js .obra:not(.vista) .cel,.obra-vista:hover .cel,.boton.miel:hover,.vitrina:hover .navegador,.vitrina:hover .cel,.js .cierre:not(.amanece) .disco,.js .cierre:not(.amanece) .rayos{transform:none}
+  .js .cierre:not(.amanece) .rayos,.js .cierre:not(.amanece) .estela{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sol" viewBox="0 0 32 32"><path d="M8 20a8 8 0 0 1 16 0z" fill="#e3a23c"/><path d="M16 9V6M23.8 12.2l2.1-2.1M8.2 12.2l-2.1-2.1" stroke="#e3a23c" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M3 20h26" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M9 24.5h14M12.5 28.5h7" stroke="#e3a23c" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-sale" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></symbol>
+  <symbol id="i-baja" viewBox="0 0 16 16"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9"/></symbol>
+</svg>
+
+<header class="cabecera">
+  <div class="ancho">
+    <a class="marca" href="#top" aria-label="Warmwake, back to top"><svg aria-hidden="true"><use href="#sol"/></svg>Warmwake</a>
+    <nav class="menu" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#how">How I work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <span class="idioma" role="group" aria-label="Language"><a href="./" aria-current="page" lang="en" hreflang="en" title="English">EN</a><span aria-hidden="true">|</span><a href="es/" data-idioma lang="es" hreflang="es" title="Español">ES</a></span>
+      <a class="boton miel chico" href="https://wa.me/56974479565?text=Hi%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-texto">WhatsApp</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="portada" id="top">
+    <div class="ancho portada-rejilla">
+      <div class="portada-texto">
+        <p class="saludo"><img class="retrato" src="assets/agustin.jpg" width="577" height="577" alt="" fetchpriority="high"><span>Hi, I’m <strong>Agustín de la Guarda</strong>, from Warmwake.</span></p>
+        <h1>Your business website, <em>built before you pay.</em></h1>
+        <p class="oferta">I build it with your photos, your services and your reviews, and send it to you live. Browse it on your phone and, if you don’t like it, you pay nothing.</p>
+        <div class="ficha">
+          <!-- PRECIO USD: pendiente de Agustín -->
+          <p class="ficha-precio sin-monto"><strong>One-time payment</strong><span>Quote in your currency</span></p>
+          <ul class="ficha-lista">
+            <li>Your own domain and hosting for the first year</li>
+            <li>3 months of changes at no cost</li>
+            <li class="opcional">Optional monthly maintenance, from month 4</li>
+          </ul>
+          <a class="enlace ficha-cotizar" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20website%2C%20in%20my%20currency" target="_blank" rel="noopener">Get a quote on WhatsApp<svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </div>
+        <div class="acciones">
+          <a class="boton miel" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20my%20business%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask for my demo on WhatsApp</a>
+          <a class="boton" href="#work">See the work<svg class="trazo" aria-hidden="true"><use href="#i-baja"/></svg></a>
+        </div>
+        <p class="tambien">I also build <a href="#services">custom systems and automations</a>.</p>
+        <p class="relacion">Warmwake is the international studio of SENTRY-CODE. Based in Chile, working with businesses worldwide.</p>
+      </div>
+      <a class="vitrina" href="https://carlaashly.cl/" target="_blank" rel="noopener" aria-label="See carlaashly.cl live, a website built for a client (opens in a new tab)">
+        <span class="navegador" aria-hidden="true">
+          <span class="navegador-barra"><i></i><i></i><i></i><span>carlaashly.cl</span></span>
+          <img src="assets/trabajos/carla-ashly-pc.webp" width="1152" height="720" decoding="async" alt="">
+        </span>
+        <img class="cel" src="assets/trabajos/carla-ashly.jpg" width="360" height="780" decoding="async" alt="">
+      </a>
+    </div>
+  </section>
+
+  <section class="prueba" aria-label="Clients with their website live">
+    <div class="ancho">
+      <div class="prueba-cabeza">
+        <h2 class="prueba-titulo">13 websites live and in use</h2>
+        <p class="prueba-nota">SENTRY-CODE clients in Chile</p>
+      </div>
+      <ul class="prueba-lista"><li>Viva Sushi</li><li>Transportes Obelisco</li><li>Carla Ashly</li><li>Construcciones JM</li><li>Residencia Senior Wall</li><li>Festival Pewma Antü</li><li>Arte Costura</li><li>Enmarcaciones Arte Fénix</li><li>Grúas Pro Express</li><li>Zona Bikers</li><li>Reparación de Espejos</li><li>Pastelería Los Avellanos</li><li>Sucu Store</li></ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="work">
+    <div class="ancho">
+      <div class="titulo">
+        <h2>Real work, live and in use.</h2>
+        <p>Thirteen websites for real SENTRY-CODE clients in Chile, live and used by their customers. Open any of them: they’re live (and in Spanish).</p>
+      </div>
+      <div class="obras">
+        <article class="obra destacada">
+          <a class="obra-vista" href="https://www.vivasushi.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/viva-sushi-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/viva-sushi.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <div class="obra-texto">
+          <h3>Viva Sushi</h3>
+          <p class="rubro">Sushi bar · San Ramón</p>
+          <p class="que">Ordering site with the full menu and a search bar. Customers build their order for dine-in, takeout or delivery, and it reaches the restaurant on WhatsApp already written out.</p>
+          <ul class="datos"><li>153 products</li><li>6 payment methods</li><li>Own domain</li></ul>
+          <a class="enlace" href="https://www.vivasushi.cl/" target="_blank" rel="noopener">vivasushi.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+          </div>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://www.transportesobelisco.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/transportes-obelisco-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/transportes-obelisco.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Transportes Obelisco</h3>
+          <p class="rubro">Moving and freight · Santiago</p>
+          <p class="que">A real video on the hero, a gallery of jobs and a quote builder that leaves the WhatsApp message ready to send.</p>
+          <ul class="datos"><li>Quote builder</li><li>Meta ad</li><li>Google Business Profile</li></ul>
+          <a class="enlace" href="https://www.transportesobelisco.cl/" target="_blank" rel="noopener">transportesobelisco.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://carlaashly.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/carla-ashly-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/carla-ashly.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Carla Ashly</h3>
+          <p class="rubro">Beauty salon · San Miguel</p>
+          <p class="que">Color, cuts, nails and facials, videos from the salon and appointments booked on WhatsApp.</p>
+          <ul class="datos"><li>334 reviews on display</li><li>Videos</li><li>WhatsApp booking</li></ul>
+          <a class="enlace" href="https://carlaashly.cl/" target="_blank" rel="noopener">carlaashly.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://construccionesjm.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/construcciones-jm-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/construcciones-jm.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Construcciones JM</h3>
+          <p class="rubro">Construction and finishing · Santiago</p>
+          <p class="que">Their real projects in photos and videos, how they work step by step and quotes straight on WhatsApp.</p>
+          <ul class="datos"><li>5.0 on Google</li><li>60+ project photos</li><li>Videos</li></ul>
+          <a class="enlace" href="https://construccionesjm.cl/" target="_blank" rel="noopener">construccionesjm.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://residenciaseniorwall.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/residencia-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/residencia.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Residencia Senior Wall</h3>
+          <p class="rubro">Long-stay senior residence · San Carlos</p>
+          <p class="que">Services, visit requests with email confirmation, a Q&amp;A assistant and a privacy policy under Chile’s Law 21.719.</p>
+          <ul class="datos"><li>Visit scheduling</li><li>Assistant</li><li>Internal system</li></ul>
+          <a class="enlace" href="https://residenciaseniorwall.cl/" target="_blank" rel="noopener">residenciaseniorwall.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://festivalpewmaantu.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/festival-pewma-antu-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/festival-pewma-antu.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Festival Pewma Antü</h3>
+          <p class="rubro">Folk festival · Chile</p>
+          <p class="que">Program, team, gallery, a countdown to the next edition and WhatsApp contact, in Spanish and English.</p>
+          <ul class="datos"><li>Bilingual</li><li>Gallery</li><li>Countdown</li></ul>
+          <a class="enlace" href="https://festivalpewmaantu.cl/" target="_blank" rel="noopener">festivalpewmaantu.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://artecostura.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/arte-costura-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/arte-costura.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Arte Costura</h3>
+          <p class="rubro">Clothing alterations · Las Condes</p>
+          <p class="que">The alterations they do, pickup and delivery in Santiago’s eastern side and a form that leaves the inquiry ready for WhatsApp.</p>
+          <ul class="datos"><li>4.8 on Google</li><li>Home pickup</li><li>Quote builder</li></ul>
+          <a class="enlace" href="https://artecostura.cl/" target="_blank" rel="noopener">artecostura.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://enmarcacionesartefenix.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/enmarcaciones-arte-fenix-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/enmarcaciones-arte-fenix.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Enmarcaciones Arte Fénix</h3>
+          <p class="rubro">Picture framing · Las Condes</p>
+          <p class="que">Custom framing and frame restoration, a gallery of work, videos from the workshop and frame quotes on WhatsApp.</p>
+          <ul class="datos"><li>4.8 on Google</li><li>Gallery</li><li>Quote builder</li></ul>
+          <a class="enlace" href="https://enmarcacionesartefenix.cl/" target="_blank" rel="noopener">enmarcacionesartefenix.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://gruasproexpressamestica.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/gruas-pro-express-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/gruas-pro-express.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Grúas Pro Express</h3>
+          <p class="rubro">24-hour tow truck · Recoleta</p>
+          <p class="que">Videos of real tows, an on-site gallery, tips for when you break down and tow requests on WhatsApp.</p>
+          <ul class="datos"><li>4.9 on Google</li><li>Videos</li><li>24/7 service</li></ul>
+          <a class="enlace" href="https://gruasproexpressamestica.cl/" target="_blank" rel="noopener">gruasproexpressamestica.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://zonabikers.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/zona-bikers-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/zona-bikers.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Zona Bikers</h3>
+          <p class="rubro">Motorcycle shop · Puente Alto</p>
+          <p class="que">The shop’s services, how they work with clear estimates, bikes that came through and inquiries on WhatsApp.</p>
+          <ul class="datos"><li>All brands</li><li>Gallery</li><li>Quote builder</li></ul>
+          <a class="enlace" href="https://zonabikers.cl/" target="_blank" rel="noopener">zonabikers.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://reparacionespejos.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/reparacion-espejos-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/reparacion-espejos.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Reparación de Espejos a Domicilio</h3>
+          <p class="rubro">Mobile car mirror repair · La Cisterna</p>
+          <p class="que">Services by type of fault, photos of real jobs, the mobile workshop and quotes from a photo of the mirror on WhatsApp.</p>
+          <ul class="datos"><li>5.0 on Google</li><li>Welcome video</li><li>Quote from a photo</li></ul>
+          <a class="enlace" href="https://reparacionespejos.cl/" target="_blank" rel="noopener">reparacionespejos.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://www.pastelerialosavellanos.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/pasteleria-los-avellanos-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/pasteleria-los-avellanos.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Pastelería Los Avellanos</h3>
+          <p class="rubro">Bakery and pastry shop · Puente Alto</p>
+          <p class="que">A gallery of custom cakes, every flavor on the inside and a quote builder that shows the price and leaves the order ready for WhatsApp.</p>
+          <ul class="datos"><li>16 flavors</li><li>Instant price</li><li>Gallery</li></ul>
+          <a class="enlace" href="https://www.pastelerialosavellanos.cl/" target="_blank" rel="noopener">pastelerialosavellanos.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+        <article class="obra">
+          <a class="obra-vista" href="https://sucustore.cl/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img class="pc" src="assets/trabajos/sucu-store-pc.webp" width="1152" height="720" loading="lazy" decoding="async" alt="">
+            <img class="cel" src="assets/trabajos/sucu-store.jpg" width="360" height="780" loading="lazy" decoding="async" alt="">
+          </a>
+          <h3>Sucu Store</h3>
+          <p class="rubro">Succulents for events · Puente Alto</p>
+          <p class="que">A catalog with quantity pricing, plaster planters and a cart that builds the order for weddings, baptisms or companies.</p>
+          <ul class="datos"><li>Order cart</li><li>Quantity pricing</li><li>Events</li></ul>
+          <a class="enlace" href="https://sucustore.cl/" target="_blank" rel="noopener">sucustore.cl<span class="solo-lector"> (opens in a new tab)</span><svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+        </article>
+      </div>
+      <p class="mas-obras"><a class="enlace" href="https://sentry-code.cl/trabajos/" target="_blank" rel="noopener">Video walkthroughs (in Spanish, on sentry-code.cl)<svg aria-hidden="true"><use href="#i-sale"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="seccion quien" id="about">
+    <div class="ancho quien-rejilla">
+      <h2>Behind Warmwake there’s <span class="junto">just one person.</span></h2>
+      <div class="carta">
+        <p>My name is Agustín de la Guarda. I’m 24 and from Valdivia, Chile. I’m a computer technician, and I’m in my third year of Cybersecurity Engineering at Universidad Mayor.</p>
+        <p>I work alone: the person who answers your WhatsApp is the same one who builds your website.</p>
+        <p class="aparte">Warmwake is the international studio of SENTRY-CODE, the studio where I build websites for businesses in Chile.</p>
+        <p class="firma"><img src="assets/agustin.jpg" width="200" height="200" loading="lazy" decoding="async" alt="">Agustín</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="how">
+    <div class="ancho">
+      <div class="titulo">
+        <h2>How I work, in four steps</h2>
+        <p>This is how I build every website, from the first message until it’s in your name.</p>
+      </div>
+      <ol class="pasos">
+        <li><span class="num" aria-hidden="true">1</span><h3>I build your website</h3><p>Tell me about your business on WhatsApp, or send me your Instagram or your Google Business Profile. I build it with your photos, your services, your reviews and the way you work.</p></li>
+        <li><span class="num" aria-hidden="true">2</span><h3>You see it working</h3><p>I send you the link so you can browse it on your phone and your computer, and ask for any changes you want.</p></li>
+        <li><span class="num" aria-hidden="true">3</span><h3>If you like it, you pay</h3><p>Only then do you pay, once. If you don’t like it, you pay nothing and I take it down.</p></li>
+        <li><span class="num" aria-hidden="true">4</span><h3>Live on your own domain in 48 hours</h3><p>It goes live on your own domain, with hosting and 3 months of changes included.</p></li>
+      </ol>
+      <div class="garantia">
+        <p>If you don’t like it, <em>you don’t pay.</em></p>
+        <a class="boton miel" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20my%20business%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>I want to see my demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion precios" id="pricing">
+    <div class="ancho">
+      <div class="titulo">
+        <h2>Clear pricing</h2>
+        <p>Three ways to get your business online, with no fine print and no paying before you see the site.</p>
+      </div>
+      <div class="planes">
+        <article class="plan principal">
+          <h3>Website</h3>
+          <p class="para">So people find you and message you.</p>
+          <!-- PRECIO USD: pendiente de Agustín -->
+          <p class="monto chico">One-time payment <span>quote in your currency</span></p>
+          <ul class="incluye">
+            <li>Design with your brand, photos and services</li>
+            <li>Orders or bookings that arrive on WhatsApp</li>
+            <li>Your own domain for one year, hosting included</li>
+            <li>3 months of changes at no cost</li>
+          </ul>
+          <a class="boton miel" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20website%2C%20in%20my%20currency" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Get a quote on WhatsApp</a>
+        </article>
+        <div class="planes-lado">
+          <article class="plan">
+            <h3>Full presence<span class="nuevo">Recommended</span></h3>
+            <p class="para">So people find you, message you and buy from you.</p>
+            <p class="monto chico">Quoted <span>for your business</span></p>
+            <ul class="incluye">
+              <li>Everything in the website plan</li>
+              <li>Google Business Profile ready: hours, photos and review button</li>
+              <li>Help with Instagram and Facebook ads</li>
+              <li>You set the ad budget, separately</li>
+            </ul>
+            <a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%27m%20interested%20in%20the%20Full%20presence%20package%20%28website%20%2B%20Google%20%2B%20ads%29" target="_blank" rel="noopener">Get a quote for the package<svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+          </article>
+          <article class="plan">
+            <h3>Monthly plan</h3>
+            <p class="para">So your website doesn’t stand still.</p>
+            <!-- PRECIO USD: pendiente de Agustín -->
+            <p class="monto chico">Quoted <span>per month, from month 4</span></p>
+            <ul class="incluye">
+              <li>Price, text and photo changes</li>
+              <li>Your Google Business Profile kept up to date</li>
+              <li>I check every month that everything works</li>
+              <li>Optional: only if you need it</li>
+            </ul>
+            <a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20the%20monthly%20plan" target="_blank" rel="noopener">Ask about it<svg aria-hidden="true"><use href="#i-sale"/></svg></a>
+          </article>
+        </div>
+      </div>
+      <p class="letra">Need something bigger? Automations and custom systems are quoted separately. <a href="#services">See services</a></p>
+    </div>
+  </section>
+
+  <section class="seccion" id="services">
+    <div class="ancho">
+      <div class="titulo">
+        <h2>What I do</h2>
+        <p>From your first website to the system that keeps your day-to-day in order.</p>
+      </div>
+      <ul class="servicios">
+        <li class="servicio">
+          <svg class="dibujo d-web" viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="11" width="50" height="42" rx="5"/><path d="M7 21h50"/><path class="b1 cel" pathLength="1" d="M14 29h20"/><path class="b2" pathLength="1" d="M14 36h30"/><path class="b3" pathLength="1" d="M14 43h17"/><rect class="b4 caja r-oro" x="37" y="39.5" width="14" height="7" rx="3.5"/></svg>
+          <div>
+            <h3>Website</h3>
+            <p class="lema">Orders and bookings on WhatsApp</p>
+            <p class="que">With your brand, your photos and your menu or services. Includes hosting, your own domain for a year and 3 months of changes. You see it live before you pay.</p>
+          </div>
+          <div class="servicio-precio">
+            <!-- PRECIO USD: pendiente de Agustín -->
+            <p class="valor">Quoted</p>
+            <p class="nota">one-time payment · quote in your currency</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20a%20website%20for%20my%20business" target="_blank" rel="noopener">Ask for a demo<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-auto" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 16h24a8 8 0 0 1 0 16H26a8 8 0 0 0 0 16h24"/><path class="pulso oro" pathLength="1" d="M14 16h24a8 8 0 0 1 0 16H26a8 8 0 0 0 0 16h24"/><circle class="tapa" cx="12" cy="16" r="4.5"/><circle class="n2 caja tapa cel" cx="52" cy="48" r="4.5"/></svg>
+          <div>
+            <h3>Automations</h3>
+            <p class="lema">The repetitive stuff, handled on its own</p>
+            <p class="que">An assistant that answers prices, hours and directions; a Google review plaque that works when a phone is held close to it; appointment requests with email confirmation.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on what you need</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20to%20automate%20something%20in%20my%20business" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-sistema" viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="9" width="50" height="46" rx="5"/><path d="M7 19h50"/><rect class="c c1 r-cel" x="14" y="36" width="7" height="12" rx="1.5"/><rect class="c c2 r-cel" x="24" y="30" width="7" height="18" rx="1.5"/><rect class="c c3 r-oro" x="34" y="26" width="7" height="22" rx="1.5"/><rect class="c c4 r-cel" x="44" y="33" width="7" height="15" rx="1.5"/></svg>
+          <div>
+            <h3>Custom systems</h3>
+            <p class="lema">From the shop floor to the system</p>
+            <p class="que">Dashboards, inventory, live orders or a full ERP, like NexERP, which I built myself. They run in the browser, on a computer or a phone.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on the scope</p>
+            <div class="enlaces"><a class="enlace" href="https://nexerp-frontend-toy0.onrender.com" target="_blank" rel="noopener">See NexERP<svg aria-hidden="true"><use href="#i-sale"/></svg></a><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20a%20quote%20for%20a%20system%20for%20my%20business" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-bot" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 9h28a6 6 0 0 1 6 6v13a6 6 0 0 1-6 6H22l-9 7v-7a6 6 0 0 1-6-6V15a6 6 0 0 1 6-6z"/><circle class="p p1 r-cel" cx="19" cy="21.5" r="2.3"/><circle class="p p2 r-cel" cx="27" cy="21.5" r="2.3"/><circle class="p p3 r-cel" cx="35" cy="21.5" r="2.3"/><g class="resp"><rect class="oro" x="29" y="42" width="28" height="14" rx="7"/><path class="oro" d="M36 49h14"/></g></svg>
+          <div>
+            <h3>WhatsApp bot<span class="nuevo">New</span></h3>
+            <p class="lema">Orders and bookings without being glued to your phone</p>
+            <p class="que">It answers the usual questions, takes orders and books appointments on WhatsApp, and lets you know when someone needs to talk to you.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on message volume</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20a%20quote%20for%20a%20WhatsApp%20bot%20for%20my%20business" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-google" viewBox="0 0 64 64" aria-hidden="true"><ellipse class="onda caja cel" cx="32" cy="52" rx="15" ry="5"/><g class="pin"><path class="tapa" d="M32 50s14-12.3 14-23a14 14 0 1 0-28 0c0 10.7 14 23 14 23z"/><circle class="oro" cx="32" cy="27" r="5"/></g></svg>
+          <div>
+            <h3>Your business on Google<span class="nuevo">New</span></h3>
+            <p class="lema">Be found when people search for you</p>
+            <p class="que">I set up your Google Business Profile in full, register your website in Google Search Console and get the review plaque ready so your customers can recommend you.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on what you already have</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20my%20business%20to%20show%20up%20better%20on%20Google" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-tareas" viewBox="0 0 64 64" aria-hidden="true"><rect x="11" y="7" width="42" height="50" rx="5"/><rect x="18" y="16" width="9" height="9" rx="2"/><path d="M33 20.5h13"/><rect x="18" y="28" width="9" height="9" rx="2"/><path d="M33 32.5h13"/><rect x="18" y="40" width="9" height="9" rx="2"/><path d="M33 44.5h8"/><path class="t1 oro" pathLength="1" d="M20 20.5l2 2 3.5-4"/><path class="t2 oro" pathLength="1" d="M20 32.5l2 2 3.5-4"/><path class="t3 oro" pathLength="1" d="M20 44.5l2 2 3.5-4"/></svg>
+          <div>
+            <h3>Automatic internal tasks<span class="nuevo">New</span></h3>
+            <p class="lema">Fewer spreadsheets by hand</p>
+            <p class="que">Daily checks, expenses, payments and reports filled in from your phone and sent to you by email as a PDF, ready to review or send to your accountant.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on the process</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20to%20automate%20a%20task%20in%20my%20business" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-tareas" viewBox="0 0 64 64" aria-hidden="true"><rect x="9" y="9" width="20" height="20" rx="2"/><rect x="35" y="9" width="20" height="20" rx="2"/><rect x="9" y="35" width="20" height="20" rx="2"/><rect class="oro" x="15" y="15" width="8" height="8"/><rect class="oro" x="41" y="15" width="8" height="8"/><rect class="oro" x="15" y="41" width="8" height="8"/><path class="t1 oro" pathLength="1" d="M37 37h6v6h-6zM49 37h6M37 49h6M49 49h6v6"/></svg>
+          <div>
+            <h3>Digital menu with QR code<span class="nuevo">New</span></h3>
+            <p class="lema">Your menu on the phone, no PDF</p>
+            <p class="que">Customers scan the QR code on the table, see the menu with photos, build their order and call the waiter. You change prices and sold-out dishes from your phone, and the kitchen gets the orders on a screen.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">Quoted</p>
+            <p class="nota">based on the number of tables</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20a%20quote%20for%20the%20digital%20QR%20menu%20for%20my%20place" target="_blank" rel="noopener">Get a quote<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+        <li class="servicio">
+          <svg class="dibujo d-google" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="48" height="36" rx="4"/><path d="M24 54h16M32 46v8"/><circle class="onda caja cel" cx="26" cy="26" r="7"/><circle class="oro" cx="38" cy="32" r="4"/><path class="tapa" d="M42 20l6 6-3 1 3 4-2 1-3-4-2 2z"/></svg>
+          <div>
+            <h3>Website visits report<span class="nuevo">New</span></h3>
+            <p class="lema">Know what people do on your website</p>
+            <p class="que">I set up visit tracking on your website and every month I send you a simple report: how many people came in, from where, what they looked at, where they left and what to change to get more messages.</p>
+          </div>
+          <div class="servicio-precio">
+            <p class="valor">First month free</p>
+            <p class="nota">then monthly or yearly · quoted in your currency</p>
+            <div class="enlaces"><a class="enlace" href="https://wa.me/56974479565?text=Hi%2C%20I%E2%80%99d%20like%20the%20visits%20report%20for%20my%20website" target="_blank" rel="noopener">Ask for the report<svg aria-hidden="true"><use href="#i-sale"/></svg></a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="faq">
+    <div class="ancho faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-lista">
+        <details open><summary>What’s the catch?</summary><p>There isn’t one. I build the website with what your business already shows on Instagram or Google, so you can see it working. If you don’t like it, you pay nothing and I take it down.</p></details>
+        <details><summary>What’s included?</summary><p>Design with your brand, orders or bookings on WhatsApp, your own domain for one year, hosting and 3 months of changes. It is a one-time payment, quoted in your currency.</p></details>
+        <details><summary>How long does it take?</summary><p>You get the first version in a few days. From there I adjust it with you until it looks the way you want.</p></details>
+        <details><summary>And after the 3 months?</summary><p>The website keeps working. If you want to keep making changes or keep your Google Business Profile up to date, there is an optional monthly plan.</p></details>
+        <details><summary>Do you work with businesses outside Chile?</summary><p>Yes. I’m based in Chile and build websites remotely, for businesses anywhere. We talk on WhatsApp or by email.</p></details>
+        <details><summary>Who are the clients shown here?</summary><p>They are real SENTRY-CODE clients in Chile. Warmwake is SENTRY-CODE’s international studio: the same person and the same way of working.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cierre" id="contact">
+    <div class="ancho cierre-centro">
+      <svg class="amanecer" viewBox="0 0 320 190" aria-hidden="true" focusable="false">
+        <defs><clipPath id="sobre-el-horizonte"><rect x="0" y="0" width="320" height="130"/></clipPath></defs>
+        <g class="rayos" stroke="#efb95f" stroke-width="3.5" stroke-linecap="round"><path d="M160 50V32M200 60.7l9-15.6M120 60.7l-9-15.6M229.3 90l15.6-9M90.7 90l-15.6-9"/></g>
+        <g clip-path="url(#sobre-el-horizonte)"><circle class="disco" cx="160" cy="130" r="64" fill="#e3a23c"/></g>
+        <path d="M22 130h276" stroke="#f4ead9" stroke-width="2.5" stroke-linecap="round"/>
+        <g stroke="#e3a23c" stroke-width="3.5" stroke-linecap="round"><path class="estela e1" d="M104 149h112"/><path class="estela e2" d="M128 166h64"/><path class="estela e3" d="M149 183h22"/></g>
+      </svg>
+      <h2>Shall I build yours?</h2>
+      <p>Tell me what you need and I’ll get back to you today. Based in Chile, working with businesses worldwide.</p>
+      <div class="acciones">
+        <a class="boton miel" href="https://wa.me/56974479565?text=Hi%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20a%20quote" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Message me on WhatsApp</a>
+      </div>
+      <p class="contacto"><a href="tel:+56974479565">+56 9 7447 9565</a><a href="mailto:contacto@sentry-code.cl">contacto@sentry-code.cl</a></p>
+    </div>
+    <p class="gigante" aria-hidden="true">Warmwake</p>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <p>Warmwake · The international studio of <span class="junto">SENTRY-CODE</span> · Based in Chile, working with businesses worldwide</p>
+    <nav aria-label="Other links">
+      <a href="https://sentry-code.cl/" target="_blank" rel="noopener">SENTRY-CODE (Chile)</a>
+      <a href="es/" data-idioma lang="es" hreflang="es">Español</a>
+      <a href="mailto:contacto@sentry-code.cl">contacto@sentry-code.cl</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="barra-wa" id="barra-wa">
+  <a class="boton miel" href="https://wa.me/56974479565?text=Hi%2C%20I%27d%20like%20to%20see%20a%20demo%20of%20my%20business%20website" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ask for my demo</a>
+</div>
+
+<script>
+(() => {
+  const d = document
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)')
+
+  // La cabecera se vuelve sólida al bajar, y la línea de los cuatro pasos se dibuja con el scroll.
+  const cabecera = d.querySelector('.cabecera')
+  const pasos = d.querySelector('.pasos')
+  let pedido = false
+  const alDesplazar = () => {
+    pedido = false
+    cabecera.classList.toggle('fija', scrollY > 24)
+    if (quieto.matches) { pasos.style.removeProperty('--avance'); return }
+    const r = pasos.getBoundingClientRect()
+    const tramo = Math.max(1, Math.min(r.height, innerHeight * 0.6))
+    const k = Math.min(1, Math.max(0, (innerHeight * 0.82 - r.top) / tramo))
+    pasos.style.setProperty('--avance', k.toFixed(3))
+  }
+  addEventListener('scroll', () => { if (!pedido) { pedido = true; requestAnimationFrame(alDesplazar) } }, { passive: true })
+  addEventListener('resize', alDesplazar)
+  quieto.addEventListener('change', alDesplazar)
+  alDesplazar()
+
+  // Los dibujos de los servicios solo se mueven mientras se ven; las capturas se asientan al aparecer;
+  // el sol del cierre sale cuando el cierre entra en pantalla.
+  const obras = d.querySelectorAll('.obra')
+  const cierre = d.getElementById('contact')
+  if ('IntersectionObserver' in window) {
+    const dibujos = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('fuera', !e.isIntersecting)), { rootMargin: '60px' })
+    d.querySelectorAll('.servicio').forEach((el) => dibujos.observe(el))
+    const asentar = new IntersectionObserver((es, o) => es.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('vista'); o.unobserve(e.target) }
+    }), { threshold: 0.18 })
+    obras.forEach((el) => asentar.observe(el))
+    const amanecer = new IntersectionObserver((es, o) => es.forEach((e) => {
+      if (e.isIntersecting) { cierre.classList.add('amanece'); o.disconnect() }
+    }), { threshold: 0.3 })
+    amanecer.observe(cierre)
+  } else {
+    obras.forEach((el) => el.classList.add('vista'))
+    cierre.classList.add('amanece')
+  }
+
+  // Botón fijo de WhatsApp en el celular: aparece al dejar atrás los botones de la portada
+  // y se esconde al llegar al cierre, que tiene los suyos.
+  const barra = d.getElementById('barra-wa')
+  const botonesPortada = d.querySelector('.portada .acciones')
+  if (barra && botonesPortada && cierre && 'IntersectionObserver' in window) {
+    const vistos = new Set()
+    const mirar = new IntersectionObserver((es) => {
+      es.forEach((e) => (e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target)))
+      const pasada = botonesPortada.getBoundingClientRect().bottom < 0
+      barra.classList.toggle('visible', pasada && !vistos.has(botonesPortada) && !vistos.has(cierre))
+    })
+    mirar.observe(botonesPortada)
+    mirar.observe(cierre)
+  }
+
+  // Selector de idioma: lleva a la misma sección en el otro idioma (las anclas se llaman igual en los dos).
+  const secciones = [...d.querySelectorAll('main section[id]')]
+  const seccionActual = () => {
+    let id = ''
+    for (const s of secciones) if (s.getBoundingClientRect().top <= innerHeight * 0.35) id = s.id
+    return id === 'top' ? '' : id
+  }
+  d.querySelectorAll('a[data-idioma]').forEach((a) => {
+    const base = a.getAttribute('href').split('#')[0]
+    const actualizar = () => { const id = seccionActual(); a.href = base + (id ? '#' + id : '') }
+    a.addEventListener('pointerdown', actualizar)
+    a.addEventListener('focus', actualizar)
+    a.addEventListener('click', actualizar)
+  })
+})()
+</script>
+</body>
+</html>
