@@ -31,15 +31,15 @@ TELEFONO = '+56 9 7447 9565'
 
 # ============================================================================
 # PRECIOS
-# PRECIO USD: pendiente de Agustín.
+# PRECIO USD: US$290 la página y US$29 al mes la mantención (Agustín, 27-12-2026).
 # Mientras 'en' sea None, la versión en inglés NO muestra monto: dice
 # «One-time payment · quote in your currency» y ofrece cotizar por WhatsApp.
 # Cuando lo defina, ponga el texto aquí (por ejemplo 'US$ 000') y vuelva a
 # correr construir.py: se actualiza la portada, la tabla de precios, los
 # servicios y la barra del celular de una vez.
 # ============================================================================
-PRECIO_WEB = {'en': None, 'es': '$80.000'}   # PRECIO USD: pendiente de Agustín
-MANTENCION = {'en': None, 'es': '$15.000'}   # PRECIO USD: pendiente de Agustín
+PRECIO_WEB = {'en': 'US$290', 'es': '$80.000'}   # USD decidido por Agustín el 27-12-2026
+MANTENCION = {'en': 'US$29', 'es': '$15.000'}   # USD decidido por Agustín el 27-12-2026
 MONEDA = {'en': '', 'es': 'CLP'}
 
 IDIOMAS = ('en', 'es')
@@ -171,10 +171,10 @@ TEXTOS = {
 MENSAJES = {
     'hola': ("Hi, I saw your website and I'd like a quote", 'Hola, vi su página y quiero cotizar'),
     'demo': ("Hi, I'd like to see a demo of my business website", 'Hola, quiero ver una demo de la página de mi negocio'),
-    'plan_web': ("Hi, I'd like a quote for a website, in my currency", 'Hola, me interesa la página web de $80.000'),
+    'plan_web': ("Hi, I'm interested in the US$290 website", 'Hola, me interesa la página web de $80.000'),
     'presencia': ("Hi, I'm interested in the Full presence package (website + Google + ads)",
                   'Hola, me interesa el paquete Presencia completa (web + Google + anuncios)'),
-    'mensual': ("Hi, I'd like to know more about the monthly plan", 'Hola, quiero saber más del plan mensual de $15.000'),
+    'mensual': ("Hi, I'd like to know more about the US$29 monthly plan", 'Hola, quiero saber más del plan mensual de $15.000'),
 }
 
 # ============================================================================
@@ -290,7 +290,7 @@ SERVICIOS = [
      'lema': ('Orders and bookings on WhatsApp', 'Pedidos y reservas por WhatsApp'),
      'que': ('With your brand, your photos and your menu or services. Includes hosting, your own domain for a year and 3 months of changes. You see it live before you pay.',
              'Con su marca, sus fotos y su carta o servicios. Incluye hosting, dominio propio por un año y 3 meses de cambios. La ve publicada antes de pagar.'),
-     'valor': (None, '$80.000'), 'nota': ('one-time payment · quote in your currency', 'CLP, pago único · mantención opcional $15.000/mes desde el cuarto mes'),
+     'valor': (None, '$80.000'), 'nota': ('one-time payment · optional maintenance US$29/month from month 4', 'CLP, pago único · mantención opcional $15.000/mes desde el cuarto mes'),
      'enlaces': [(('Ask for a demo', 'Pedir demo'), ("Hi, I'd like a website for my business", 'Hola, quiero una página web para mi negocio'))]},
     {'dibujo': 'auto',
      'titulo': ('Automations', 'Automatizaciones'), 'nuevo': (None, None),
@@ -362,7 +362,7 @@ SERVICIOS = [
 PREGUNTAS = [
     {'en': ("What's the catch?", "There isn't one. I build the website with what your business already shows on Instagram or Google, so you can see it working. If you don't like it, you pay nothing and I take it down."),
      'es': ('¿Dónde está la trampa?', 'No hay. Armo la página con lo que su negocio ya muestra en Instagram o Google para que la vea funcionando. Si no le gusta, no paga nada y la doy de baja.')},
-    {'en': ("What's included?", 'Design with your brand, orders or bookings on WhatsApp, your own domain for one year, hosting and 3 months of changes. It is a one-time payment, quoted in your currency.'),
+    {'en': ("What's included in the US$290?", 'Design with your brand, orders or bookings on WhatsApp, your own domain for one year, hosting and 3 months of changes. It is a one-time payment in US dollars.'),
      'es': ('¿Qué incluyen los $80.000?', 'El diseño con su marca, los pedidos o reservas por WhatsApp, el dominio por un año, el hosting y 3 meses de cambios. Es un pago único.')},
     {'en': ('How long does it take?', 'You get the first version in a few days. From there I adjust it with you until it looks the way you want.'),
      'es': ('¿Cuánto se demora?', 'La primera versión la tiene en pocos días. Desde ahí la ajusto con usted hasta que quede como la quiere.')},
@@ -532,8 +532,10 @@ def json_ld(lang):
         'parentOrganization': {'@type': 'Organization', 'name': 'SENTRY-CODE', 'url': 'https://sentry-code.cl/'},
         'founder': {'@type': 'Person', 'name': 'Agustín de la Guarda'},
     }
-    if PRECIO_WEB[lang] and lang == 'es':
+    if lang == 'es':
         datos['makesOffer'] = [{'@type': 'Offer', 'name': 'Página web para negocios', 'price': '80000', 'priceCurrency': 'CLP'}]
+    else:
+        datos['makesOffer'] = [{'@type': 'Offer', 'name': 'Website for small businesses', 'price': '290', 'priceCurrency': 'USD'}]
     return json.dumps(datos, ensure_ascii=False)
 
 
